@@ -1,0 +1,6 @@
+{
+  "name": "Invento",
+  "description": "Modern Minimalist Colorful Product Stock and Vendor Financials manager with Roles, live canvas gauges, and offline-first Room persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
